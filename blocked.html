@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Pausa de foco</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f3d3e;color:#fff;font-family:Segoe UI,Arial,sans-serif;text-align:center}
+  .box{max-width:520px;padding:32px}
+  h1{font-size:30px;margin:0 0 8px}
+  .t{font-size:64px;font-weight:700;margin:16px 0;font-variant-numeric:tabular-nums}
+  a.btn,button{display:inline-block;background:#1abc9c;color:#06302f;border:0;border-radius:10px;padding:14px 22px;font-size:17px;font-weight:600;text-decoration:none;cursor:pointer}
+  details{margin-top:28px;opacity:.85}
+  input{padding:10px;border-radius:8px;border:0;width:110px;text-align:center;font-size:16px}
+  #msg{margin-top:8px;min-height:20px}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>⏸️ Pausa de foco</h1>
+  <p>Você usou o tempo máximo em sites extras. Os sistemas de trabalho continuam liberados.</p>
+  <div class="t" id="t">--:--</div>
+  <p>para os sites extras voltarem.</p>
+  <a class="btn" href="desktop.html">Voltar ao meu Desktop</a>
+  <details>
+    <summary>Liberação pelo supervisor</summary>
+    <p><input id="pin" type="password" placeholder="PIN" inputmode="numeric"> <button id="ok">Liberar</button></p>
+    <div id="msg"></div>
+  </details>
+</div>
+<script src="blocked.js"></script>
+</body>
+</html>

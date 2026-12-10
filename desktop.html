@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desktop do Plantão</title>
+<link rel="stylesheet" href="desktop.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<section id="login" class="center">
+  <div class="card">
+    <div class="logo">🏥</div>
+    <h1>UPA Rocinha</h1>
+    <p class="sub">Entre com sua matrícula para iniciar o plantão</p>
+    <input id="mat" placeholder="Matrícula" inputmode="numeric" autocomplete="off">
+    <input id="senha" type="password" placeholder="Senha" autocomplete="off">
+    <button id="entrar" class="primary">Entrar</button>
+    <div id="erro" class="erro"></div>
+    <details class="teste">
+      <summary>Usuários de teste</summary>
+      <div id="listaTeste"></div>
+    </details>
+  </div>
+</section>
+
+<!-- DESKTOP -->
+<section id="desk" hidden>
+  <header>
+    <div class="brand">🏥 UPA Rocinha</div>
+    <div class="mid"><span id="turno" class="pill"></span></div>
+    <div class="right">
+      <span id="relogio" class="clock"></span>
+      <span id="quem" class="user"></span>
+      <button id="sair" class="ghost">Sair</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="left">
+      <h2>Meus sistemas</h2>
+      <div id="tiles" class="tiles"></div>
+
+      <div id="foco" class="foco">
+        <div class="foco-top"><b>🌐 Navegação livre</b><span id="focoTxt"></span></div>
+        <div class="bar"><div id="focoBar"></div></div>
+        <small id="focoNota"></small>
+      </div>
+    </div>
+
+    <aside>
+      <h2>Minha agenda do plantão</h2>
+      <ul id="agenda" class="agenda"></ul>
+      <small class="hint">Os lembretes avisam mesmo que você esteja em outro sistema.</small>
+    </aside>
+  </main>
+</section>
+
+<script src="config.js"></script>
+<script src="desktop.js"></script>
+</body>
+</html>

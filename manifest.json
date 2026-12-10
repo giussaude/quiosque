@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Desktop do Plantão - UPA Rocinha",
+  "version": "0.1.0",
+  "description": "Área de trabalho virtual do plantão, agenda por perfil e controle de tempo em sites extras.",
+  "permissions": ["tabs", "alarms", "storage", "idle", "notifications"],
+  "background": { "service_worker": "background.js" },
+  "chrome_url_overrides": { "newtab": "desktop.html" },
+  "action": { "default_title": "Desktop do Plantão" },
+  "icons": { "128": "icon128.png" }
+}
